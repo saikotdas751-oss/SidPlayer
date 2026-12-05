@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SidPlayer" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/sid_black</item>
+        <item name="android:colorBackground">@color/sid_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/sid_red</item>
+        <item name="android:textColorPrimary">#FFFFFFFF</item>
+    </style>
+</resources>

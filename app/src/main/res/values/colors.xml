@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sid_black">#FF050505</color>
+    <color name="sid_red">#FFFF2020</color>
+    <color name="ic_launcher_background">#FF050505</color>
+</resources>
